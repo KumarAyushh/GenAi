@@ -1,0 +1,7 @@
+GenerateContentConfig  is a configuration object used in the Google Gen AI SDK (Gemini API) to control how the model generates responses.
+
+This configuration allows you to set parameters like creativity (temperature), response length, and format (JSON), as well as system instructions.
+
+429 error limit exhausted
+
+503 error gemini busy, too many request or server error 
