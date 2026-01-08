@@ -1,21 +1,154 @@
-# Node.js dependencies
+# ===========================
+# Node.js
+# ===========================
 node_modules/
-
-# Local env files
-.env
-
-# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
 
-# OS files
-.DS_Store
-Thumbs.db
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# Optional: build outputs
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+.pytype/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ===========================
+# VS Code Extensions
+# ===========================
+*.vsix
+out/
+.vscode-test/
+.vscode/
+.vscode-server/
+*.code-workspace
+
+# ===========================
+# Build Outputs
+# ===========================
 dist/
 build/
+*.tsbuildinfo
 
-# Editor directories
-.vscode/
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+ehthumbs_vista.db
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===========================
+# IDEs and Editors
+# ===========================
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ===========================
+# Testing
+# ===========================
+coverage/
+.nyc_output/
+test-results/
+junit.xml
+
+# ===========================
+# Misc
+# ===========================
+*.log
+.cache/
+.temp/
+.tmp/
+temp/
+tmp/
+
+# ===========================
+# Documents (optional - uncomment if needed)
+# ===========================
+# *.pdf
+# *.doc
+# *.docx
+# *.ppt
+# *.pptx
+# *.xls
+# *.xlsx
+
+# ===========================
+# API Keys and Secrets
+# ===========================
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ===========================
+# Package Manager Lock Files (optional)
+# ===========================
+# Uncomment if you don't want to track lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

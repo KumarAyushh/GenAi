@@ -5,3 +5,31 @@ This configuration allows you to set parameters like creativity (temperature), r
 429 error limit exhausted
 
 503 error gemini busy, too many request or server error 
+
+1️⃣ process.argv — what is this?
+
+process.argv is an array of command-line arguments passed to Node.js.
+
+2️⃣ Why process.argv[2]?
+
+0 → Node executable
+
+1 → JS file name
+
+2 → first user argument
+
+So:
+
+process.argv[2] === 'src'
+
+
+3️⃣ What does || '.' mean?
+
+This is logical OR fallback.
+
+Meaning:
+
+“If process.argv[2] exists, use it.
+Otherwise, use '.'.”
+
+'.' = current directory

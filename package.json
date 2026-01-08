@@ -1,5 +1,25 @@
 {
   "dependencies": {
     "readline-sync": "^1.4.10"
-  }
+  },
+  "name": "gen-ai",
+  "version": "1.0.0",
+  "description": "A concise, well-organized playground for learning and experimenting with Generative AI (Gemini / Google Gen AI) and related projects. This repository collects tutorials, example code, and utilities to help you learn, prototype, and share safe Gen AI experiments.",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KumarAyushh/GenAi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KumarAyushh/GenAi/issues"
+  },
+  "homepage": "https://github.com/KumarAyushh/GenAi#readme"
 }

@@ -1,0 +1,66 @@
+{
+    "name": "code-reviewer-ai",
+    "displayName": "AI Code Reviewer",
+    "description": "Your personal AI Code Reviewer and Assistant",
+    "version": "0.0.1",
+    "publisher": "codelamp-ai",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onView:codeReviewer.chatView"
+    ],
+    "main": "./src/extension.js",
+    "contributes": {
+        "viewsContainers": {
+            "activitybar": [
+                {
+                    "id": "codeReviewer",
+                    "title": "Code Reviewer",
+                    "icon": "media/icon.svg"
+                }
+            ]
+        },
+        "views": {
+            "codeReviewer": [
+                {
+                    "type": "webview",
+                    "id": "codeReviewer.chatView",
+                    "name": "AI Code Reviewer"
+                }
+            ]
+        },
+        "configuration": {
+            "title": "AI Code Reviewer",
+            "properties": {
+                "codeReviewer.apiKey": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Your Gemini API Key",
+                    "scope": "application"
+                }
+            }
+        }
+    },
+    "scripts": {
+        "lint": "eslint .",
+        "test": "node ./test/runTest.js"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.80.0",
+        "@types/glob": "^8.1.0",
+        "@types/mocha": "^10.0.1",
+        "@types/node": "20.2.5",
+        "eslint": "^8.41.0",
+        "glob": "^8.1.0",
+        "mocha": "^10.2.0",
+        "typescript": "^5.1.3",
+        "@vscode/test-electron": "^2.3.2"
+    },
+    "dependencies": {
+        "@google/genai": "^1.34.0"
+    }
+}
